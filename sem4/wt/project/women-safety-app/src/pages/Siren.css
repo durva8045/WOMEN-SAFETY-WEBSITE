@@ -1,0 +1,83 @@
+.siren-container {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+  z-index: 9999;
+  animation: pageFadeIn 0.3s ease;
+}
+
+.siren-active {
+  animation: flashRed 0.8s infinite;
+}
+
+@keyframes flashRed {
+  0% { background: #ff0a54; }
+  50% { background: #3a0010; }
+  100% { background: #ff0a54; }
+}
+
+.siren-content {
+  text-align: center;
+  color: #fff;
+  z-index: 10;
+  padding: 20px;
+}
+
+.siren-icon-wrapper {
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 30px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  border: 4px solid #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: pulseScale 0.8s infinite alternate;
+}
+
+@keyframes pulseScale {
+  from { transform: scale(1); }
+  to { transform: scale(1.15); }
+}
+
+.siren-icon {
+  font-size: 80px;
+}
+
+.siren-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin: 0 0 10px;
+  text-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+.siren-sub {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin-bottom: 50px;
+}
+
+.siren-stop-btn {
+  background: #fff;
+  color: #ff0a54;
+  font-size: 1.1rem;
+  padding: 16px 32px;
+  border-radius: 30px;
+  font-weight: 700;
+  border: none;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: transform 0.2s;
+}
+
+.siren-stop-btn:active {
+  transform: scale(0.95);
+}

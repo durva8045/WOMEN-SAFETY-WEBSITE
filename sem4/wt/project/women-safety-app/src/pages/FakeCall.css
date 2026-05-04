@@ -1,0 +1,92 @@
+.fake-call-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: linear-gradient(180deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  animation: fadeIn 0.35s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.fake-call-screen__inner {
+  text-align: center;
+  color: #fff;
+  max-width: 320px;
+}
+
+.fake-call-screen__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  opacity: 0.85;
+  margin: 0 0 28px;
+  animation: pulse-label 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse-label {
+  0%,
+  100% {
+    opacity: 0.7;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.fake-call-screen__name {
+  margin: 20px 0 8px;
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.fake-call-screen__sub {
+  margin: 0 0 40px;
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
+
+.fake-call-screen__actions {
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+  margin-top: 8px;
+}
+
+.fake-call-btn {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  color: #fff;
+  transition: transform 0.2s;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.fake-call-btn:active {
+  transform: scale(0.92);
+}
+
+.fake-call-btn--reject {
+  background: linear-gradient(135deg, #e63946, #c1121f);
+}
+
+.fake-call-btn--accept {
+  background: linear-gradient(135deg, #2a9d8f, #1d7a6f);
+}
